@@ -101,7 +101,11 @@ notes:
       November 3, 2026 general election ballot, in the municipal election
       section, where candidates are nominated by petition. The township
       says Mariana Horta was elected Councilor-at-Large at that election.
+      With all 41 districts reporting, the county's results show Horta with
+      6,237 votes, Antoinette (Toni) Martin with 5,350 and Kyle Porro with
+      2,838.
     sources:
+      - { title: "Essex County Clerk, 2026 General Election results (county results site, last updated November 18, 2026)", url: "https://results.enr.clarityelections.com/NJ/Essex/127486/web.345435/#/summary" }
       - { title: "Councilor At-Large Mariana Horta (township page)", url: "https://www.montclairnjusa.org/Government/Mayor-Township-Council/Councilor-At-Large-Mariana-Horta-page" }
       - { title: "Councilor At-Large William Harrison (township page)", url: "https://www.montclairnjusa.org/Government/Mayor-Township-Council/Councilor-At-Large-William-Harrison-page" }
       - { title: "Petitions Filed for Councilor-At-Large Vacancy (township notice, August 20, 2026)", url: "https://www.montclairnjusa.org/News-articles/Petitions-Filed-for-Councilor-At-Large-Vacancy" }
@@ -188,5 +192,5 @@ sources:
   - { title: "Township Council Regular Meeting agenda, July 14, 2026 (PDF)", url: "https://d3n9y02raazwpg.cloudfront.net/montclairnj/e2c879be-52dc-11f1-9b4d-005056a89546-fb19c21b-5e25-4634-955b-6f6fb6884b5e-1783735594.pdf" }
 needs_verification:
   - Quorum (the township code and R-24-151 do not state one); the comment rules above are as printed on the July 14, 2026 agenda
-  - When Mariana Horta took office, and the vote totals (the township says the County Clerk posts official results)
+  - When Mariana Horta took office; the county results page does not mark the results final
   - The term of the at-large seat filled in November 2026 (the 2026 user-friendly budget lists it as ending June 30, 2028)

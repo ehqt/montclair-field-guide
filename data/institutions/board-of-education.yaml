@@ -43,6 +43,19 @@ professionals:
   - { name: Dana Sullivan, role: Interim Business Administrator and Board Secretary }
   - { name: Beth Brooks,   role: Treasurer of School Monies }
 
+notes:
+  - title: November 3, 2026 election results
+    body: >-
+      Three seats were on the ballot, the terms the district lists as
+      2024-2026. With all 41 districts reporting, the county's results show
+      David Moon (8,051 votes), Corey Pierson (7,682) and Richard Reynics
+      (5,772) with the most votes, followed by Ayelet Haran (5,505), Andrew
+      W. Gideon (4,432), George Simpson (3,410) and Brandie Bookhart
+      (2,834). The roster above is the district's, which still lists the
+      members whose terms end in 2026.
+    sources:
+      - { title: "Essex County Clerk, 2026 General Election results (county results site, last updated November 18, 2026)", url: "https://results.enr.clarityelections.com/NJ/Essex/127486/web.345435/#/summary" }
+
 meets:
   schedule: First and third Mondays, public session about 7:30 pm
   schedule_note: >
@@ -77,9 +90,10 @@ links:
   minutes: https://www.montclairps.org/board_of_education/minutes
   policies: https://www.montclairps.org/board_of_education/bylaws_and_policies
 
-last_verified: 2026-10-16
+last_verified: 2026-11-29
 verification_level: district pages read in a browser
 sources:
+  - { title: "Essex County Clerk, 2026 General Election results (county results site, last updated November 18, 2026)", url: "https://results.enr.clarityelections.com/NJ/Essex/127486/web.345435/#/summary" }
   - { title: "Board of Education (district page)", url: "https://www.montclairps.org/board_of_education" }
   - { title: "About the Board (district page)", url: "https://www.montclairps.org/board_of_education/about_the_board" }
   - { title: "Superintendent (district page)", url: "https://www.montclairps.org/district/superintendent" }
@@ -87,7 +101,7 @@ sources:
 
 needs_verification:
   - Length of a term and the month terms begin
-  - Who won the three seats on the November 3, 2026 ballot
+  - When the members chosen in November 2026 take their seats; the county results page does not mark the results final
   - The Superintendent's contract
   - Quorum and the board's public comment time limits
   - What the board cannot decide
