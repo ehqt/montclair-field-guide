@@ -19,7 +19,7 @@ limits:
 
 how_seated: >-
   Elected by voters. The board's nine members are elected by the community.
-  Three seats are on Montclair's November 3, 2026 general election ballot.
+  Three seats were on Montclair's November 3, 2026 general election ballot.
 seated_source: { title: "About the Board (district page)", url: "https://www.montclairps.org/board_of_education/about_the_board" }
 appointed_by: null
 reports_to: null
@@ -87,6 +87,7 @@ sources:
 
 needs_verification:
   - Length of a term and the month terms begin
+  - Who won the three seats on the November 3, 2026 ballot
   - The Superintendent's contract
   - Quorum and the board's public comment time limits
   - What the board cannot decide

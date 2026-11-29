@@ -36,17 +36,17 @@ members:
   # Names, seats, phones and emails are on the Mayor & Township Council page.
   - { name: Dr. Renee Baskerville,   role: Mayor,                                   seated_by: elected }
   - { name: Susan Shin Andersen,      role: Deputy Mayor and Councilor At Large,     seated_by: elected }
-  - { name: William Harrison,         role: Councilor At Large,                      seated_by: appointed }
+  - { name: Mariana Horta,            role: Councilor At Large,                      seated_by: elected }
   - { name: Erik D'Amato,             role: 1st Ward Councilor,                      seated_by: elected }
   - { name: Eileen Birmingham,        role: 2nd Ward Councilor,                      seated_by: elected }
   - { name: Rahum Williams,           role: 3rd Ward Councilor,                      seated_by: elected }
   - { name: Aminah Toler,             role: 4th Ward Councilor,                      seated_by: elected }
-roster_as_of: 2026-10-16
+roster_as_of: 2026-11-29
 
 professionals:
   - { name: "Stephen D. Marks", credentials: "PP, AICP", role: Township Manager }
-  # Listed as Municipal Clerk in the township's 2026 user-friendly budget.
-  - { name: Angelese Bermudez Nieves, role: Municipal Clerk }
+  # Signs certified resolutions as Township Clerk (e.g. R-24-151).
+  - { name: Angelese Bermúdez Nieves, role: Township Clerk }
 
 notes:
   - title: The council-manager plan
@@ -77,24 +77,32 @@ notes:
       rules by resolution.
     sources:
       - { title: "Montclair Code, Chapter 3, Article II: Township Council (eCode360)", url: "https://ecode360.com/7184387" }
+  - title: Robert's Rules of Order
+    body: >-
+      At its July 1, 2024 meeting the Council adopted resolution R-24-151,
+      under which its organization, questions of order and conduct of
+      business are governed by Robert's Rules of Order, Revised, wherever
+      they apply, except as the charter provides otherwise.
+    sources:
+      - { title: "Resolution R-24-151, Adopting Robert's Rules of Order, July 1, 2024 (PDF, eCode360)", url: "https://ecode360.com/MO0769/document/753066251.pdf" }
   - title: Current terms end June 30, 2028
     body: >-
       The township's 2026 user-friendly budget, a form filed with the state,
       lists June 30, 2028 as the end of the Mayor's term and of each
-      councilor's term, including the at-large seat now held by William
-      Harrison.
+      councilor's term, including the at-large seat filled at the November
+      2026 election.
     sources:
       - { title: "Township of Montclair, 2026 User Friendly Budget (PDF)", url: "https://www.montclairnjusa.org/files/sharedassets/public/v/2/government/departments/finance-and-taxes/financial-information/annual-user-friendly-budgets/user-friendly-budget-2026.pdf" }
-  - title: On the November 3, 2026 ballot
+  - title: The at-large vacancy filled in November 2026
     body: >-
-      One Councilmember At Large seat is on Montclair's 2026 general
-      election ballot, in the municipal election section, where candidates
-      are nominated by petition. The seat had been vacated, and at its
-      October 7, 2025 meeting the Council unanimously appointed William
-      Harrison to fill it until the special election in November 2026.
-      Voters will elect a Councilor-At-Large to fill the vacancy he now
-      holds.
+      An at-large seat had been vacated, and at its October 7, 2025 meeting
+      the Council unanimously appointed William Harrison to fill it until
+      the special election in November 2026. The seat was on Montclair's
+      November 3, 2026 general election ballot, in the municipal election
+      section, where candidates are nominated by petition. The township
+      says Mariana Horta was elected Councilor-at-Large at that election.
     sources:
+      - { title: "Councilor At-Large Mariana Horta (township page)", url: "https://www.montclairnjusa.org/Government/Mayor-Township-Council/Councilor-At-Large-Mariana-Horta-page" }
       - { title: "Councilor At-Large William Harrison (township page)", url: "https://www.montclairnjusa.org/Government/Mayor-Township-Council/Councilor-At-Large-William-Harrison-page" }
       - { title: "Petitions Filed for Councilor-At-Large Vacancy (township notice, August 20, 2026)", url: "https://www.montclairnjusa.org/News-articles/Petitions-Filed-for-Councilor-At-Large-Vacancy" }
       - { title: "Essex County Clerk, 2026 Official General Election Sample Ballots (PDF), Township of Montclair pages", url: "https://www.essexclerk.com/_Content/pdf/Essex-2026-Sample-Ballots.pdf" }
@@ -158,7 +166,7 @@ links:
   ward_map: https://www.montclairnjusa.org/Government/Mayor-Township-Council/Find-Your-Ward
   manager_page: https://www.montclairnjusa.org/Government/Office-of-the-Township-Manager
 
-last_verified: 2026-10-16
+last_verified: 2026-11-29
 verification_level: township pages read in a browser
 sources:
   - { title: "Mayor & Township Council (township page)", url: "https://www.montclairnjusa.org/Government/Mayor-Township-Council" }
@@ -175,8 +183,10 @@ sources:
 
   - { title: "Councilor At-Large William Harrison (township page)", url: "https://www.montclairnjusa.org/Government/Mayor-Township-Council/Councilor-At-Large-William-Harrison-page" }
   - { title: "Petitions Filed for Councilor-At-Large Vacancy (township notice, August 20, 2026)", url: "https://www.montclairnjusa.org/News-articles/Petitions-Filed-for-Councilor-At-Large-Vacancy" }
+  - { title: "Resolution R-24-151, Adopting Robert's Rules of Order, July 1, 2024 (PDF, eCode360)", url: "https://ecode360.com/MO0769/document/753066251.pdf" }
+  - { title: "Councilor At-Large Mariana Horta (township page)", url: "https://www.montclairnjusa.org/Government/Mayor-Township-Council/Councilor-At-Large-Mariana-Horta-page" }
   - { title: "Township Council Regular Meeting agenda, July 14, 2026 (PDF)", url: "https://d3n9y02raazwpg.cloudfront.net/montclairnj/e2c879be-52dc-11f1-9b4d-005056a89546-fb19c21b-5e25-4634-955b-6f6fb6884b5e-1783735594.pdf" }
 needs_verification:
-  - Quorum, and the Council resolution setting its procedural rules (Montclair Code § 3-10); the comment rules above are as printed on the July 14, 2026 agenda
+  - Quorum (the township code and R-24-151 do not state one); the comment rules above are as printed on the July 14, 2026 agenda
+  - When Mariana Horta took office, and the vote totals (the township says the County Clerk posts official results)
   - The term of the at-large seat filled in November 2026 (the 2026 user-friendly budget lists it as ending June 30, 2028)
-  - The Clerk's name on a township page (it is taken from the 2026 user-friendly budget)

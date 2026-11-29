@@ -72,7 +72,7 @@ meets:
     remotely if a public health, state or local emergency has been
     declared.
   location: Council Chamber, Municipal Building, 205 Claremont Avenue
-  quorum: null
+  quorum: 4   # bylaws, 1:3-3
   dates:
     - { date: 2026-01-22 }
     - { date: 2026-02-19, note: Canceled }
@@ -88,7 +88,12 @@ meets:
     - { date: 2026-12-17 }
 
 how_to_engage:
-  public_comment: null
+  public_comment: >
+    At a hearing on an application, objectors and the public may
+    cross-examine the applicant's witnesses, and the public may
+    cross-examine objectors' witnesses. Public comments come after the
+    evidence and before the commission deliberates and votes. Witnesses
+    testify under oath (bylaws adopted May 30, 2019, Rule 1:3-12).
   notice: >-
     Agendas, pending application materials and minutes are posted on the
     commission's pages. The Department of Planning & Community Development
@@ -109,14 +114,14 @@ links:
   minutes: https://www.montclairnjusa.org/Government/Advisory-Committee-Boards-and-Commissions/Historic-Preservation-Commission/Minutes-Video
   file_an_application: https://www.montclairnjusa.org/Government/Advisory-Committee-Boards-and-Commissions/Historic-Preservation-Commission/File-an-Application
 
-last_verified: 2026-10-16
+last_verified: 2026-11-29
 verification_level: township pages read in a browser
 sources:
   - { title: "Historic Preservation Commission (township page)", url: "https://www.montclairnjusa.org/Government/Advisory-Committee-Boards-and-Commissions/Historic-Preservation-Commission" }
   - { title: "Historic Preservation Commission, Members (township page)", url: "https://www.montclairnjusa.org/Government/Advisory-Committee-Boards-and-Commissions/Historic-Preservation-Commission/Members" }
   - { title: "Historic Preservation Commission, Schedule of Meetings (township page)", url: "https://www.montclairnjusa.org/Government/Advisory-Committee-Boards-and-Commissions/Historic-Preservation-Commission/Schedule-of-Meetings" }
 
+  - { title: "Historic Preservation Commission, Official Rules of Procedure / Bylaws, adopted May 30, 2019 (PDF, township site)", url: "https://www.montclairnjusa.org/files/sharedassets/public/v/1/government/boards-and-commission/documents/historical-preservation/hpc-by-laws_2019.pdf" }
 needs_verification:
   - Members' terms
-  - Quorum and public comment rules (in the commission's bylaws, not yet read)
   - What the commission cannot decide
