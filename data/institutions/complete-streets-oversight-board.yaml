@@ -31,17 +31,20 @@ appointed_by: The Township Manager, the Chief of Police and the Township Council
 reports_to: null
 
 members:
-  # As listed on the board's page, which names Jacob Nieman twice.
+  # As listed on the board's page, which names Jacob Nieman twice. The
+  # Council appointed him as a public member (R-25-248). Matt Silverman's
+  # public seat (R-26-228) is not yet on the page.
   - { name: Austin Ashley,          role: Department of Community Services }
-  - { name: Dr. Renee Baskerville,  role: Mayor }
+  - { name: Dr. Renee Baskerville,  role: Mayor, term_ends: "Ends Jun 30, 2028" }
   - { name: Sgt. Ramil Carandang,   role: Police Department }
   - { name: Norberto Hernandez,     role: Department of Engineering }
-  - { name: Jacob Nieman,           role: Public }
-  - { name: Susan Shin Andersen,    role: Deputy Mayor }
+  - { name: Jacob Nieman,           role: Public, term_ends: "Ends Jul 22, 2027" }
+  - { name: Susan Shin Andersen,    role: Deputy Mayor, term_ends: "Ends Jun 30, 2028" }
   - { name: Janice Talley,          role: Department of Planning }
   - { name: Jacob Nieman,           role: Complete Streets Department }
-  - { name: Amy Veach,              role: Public }
-roster_as_of: 2026-10-16
+  - { name: Matt Silverman,         role: Public, term_ends: "Ends Jul 13, 2028" }
+  - { name: Amy Veach,              role: Public, term_ends: "Ends Jul 22, 2027" }
+roster_as_of: 2026-11-29
 
 meets:
   schedule: Second Thursday of the month, 12:00 pm
@@ -72,11 +75,14 @@ how_to_engage:
 links:
   official_page: https://www.montclairnjusa.org/Government/Advisory-Committee-Boards-and-Commissions/Complete-Streets-Oversight-Board
 
-last_verified: 2026-10-16
+last_verified: 2026-11-29
 verification_level: township page read in a browser
 sources:
   - { title: "Complete Streets Oversight Board (township page)", url: "https://www.montclairnjusa.org/Government/Advisory-Committee-Boards-and-Commissions/Complete-Streets-Oversight-Board" }
+  - { title: "Resolution R-25-248 (PDF, eCode360, August 12, 2025)", url: "https://ecode360.com/MO0769/document/753176574.pdf" }
+  - { title: "Resolution R-26-228 (PDF, eCode360, July 14, 2026)", url: "https://ecode360.com/MO0769/document/753269933.pdf" }
 
 needs_verification:
-  - Who the Complete Streets Director is (the page lists Jacob Nieman both as a public member and for the Complete Streets Department)
+  - Who the Complete Streets Director is (the page lists Jacob Nieman both as a public member, the seat the Council appointed him to in R-25-248, and for the Complete Streets Department)
+  - Who fills the governing-body seat R-25-248 gave to Councilor Carmel Loughman, who left the Council in September 2025
   - Public comment rules

@@ -1,0 +1,108 @@
+# Montclair Field Guide: one institution file
+# From the township's Parks & Recreation Advisory Committee page and its
+# proposed 2026-2027 calendar (read in a browser 2026-11-29), and the
+# Council's appointment resolutions on eCode360.
+
+id: parks-recreation-advisory-committee
+name: Parks & Recreation Advisory Committee
+aliases: [PRCA-AC, Parks Committee, Recreation Advisory Committee, Parks]
+category: services
+
+summary: >
+  A committee of representatives of local parks and park "user groups"
+  that advises the Township Council on parks, playgrounds, public pools,
+  the ice skating arena, recreation programs and special events.
+powers:
+  # From the committee's page.
+  - Advise the Council on the renovation and maintenance of facilities, including parks, playgrounds, public pools and the ice skating arena
+  - Advise the Council on municipal recreation programs and special events
+limits:
+  - null   # TO VERIFY
+
+how_seated: >-
+  Appointed by the Township Council by resolution, for terms set in each
+  resolution (recent appointments run three years).
+seated_source: { title: "Resolution R-26-298 (PDF, eCode360, September 15, 2026)", url: "https://ecode360.com/MO0769/document/753285613.pdf" }
+appointed_by: The Township Council
+reports_to: null
+
+members:
+  # The township's page lists no members. These are the people the Council
+  # appointed or reappointed by resolution since 2024 whose terms have not
+  # ended; a resignation would not show here.
+  - { name: William Scott,   role: Member, term_ends: "Ends Dec 31, 2028" }
+  - { name: Marcia Almeida,  role: Member, term_ends: "Ends Dec 31, 2028" }
+  - { name: John Cronogue,   role: Member, term_ends: "Ends Dec 31, 2028" }
+  - { name: Janet Shapiro,   role: Member, term_ends: "Ends Dec 31, 2028" }
+  - { name: Tonja Isola,     role: Member, term_ends: "Ends Dec 31, 2028" }
+  - { name: Jose German,     role: Member, term_ends: "Ends Dec 31, 2026" }
+  - { name: Stacy Dunnemann, role: Member, term_ends: "Ends Dec 16, 2027" }
+  - { name: Jeffrey Peralte, role: Member, term_ends: "Ends Jul 13, 2029" }
+  - { name: Allison Fishman, role: Member, term_ends: "Ends Sep 14, 2029" }
+  - { name: Tiffany Malloy,  role: Member, term_ends: "Ends Sep 14, 2029" }
+  - { name: Nicole Falzon,   role: Member, term_ends: "Ends Sep 14, 2029" }
+roster_as_of: 2026-11-29
+
+notes:
+  - title: Where this roster comes from
+    body: >-
+      The committee's page has no member list. The names above come from
+      the Council's appointment resolutions: R-24-048 (February 13, 2024),
+      R-24-296 (December 17, 2024), R-26-100 (March 17, 2026), R-26-227
+      (July 14, 2026) and R-26-298 (September 15, 2026).
+    sources:
+      - { title: "Resolution R-24-048 (PDF, eCode360, February 13, 2024)", url: "https://ecode360.com/MO0769/document/753065805.pdf" }
+      - { title: "Resolution R-24-296 (PDF, eCode360, December 17, 2024)", url: "https://ecode360.com/MO0769/document/753114046.pdf" }
+      - { title: "Resolution R-26-100 (PDF, eCode360, March 17, 2026)", url: "https://ecode360.com/MO0769/document/753239987.pdf" }
+      - { title: "Resolution R-26-227 (PDF, eCode360, July 14, 2026)", url: "https://ecode360.com/MO0769/document/753271334.pdf" }
+      - { title: "Resolution R-26-298 (PDF, eCode360, September 15, 2026)", url: "https://ecode360.com/MO0769/document/753285613.pdf" }
+  - title: Park tour and cleanup
+    body: >-
+      The proposed calendar also lists an annual park visitation tour on
+      the second Saturday in October (October 10, 2026) and a town-wide
+      park cleanup on a Saturday during Earth Week (April 24, 2027),
+      suggested for 9:00 am to noon.
+    sources:
+      - &cal { title: "Proposed PRCA-AC 2026-2027 Meeting & Activity Calendar (PDF, township site)", url: "https://www.montclairnjusa.org/files/sharedassets/public/v/1/government/boards-and-commission/documents/parks-amp-recreation-advisory-committee/prca-ac-calendar-for-2026-27.pdf" }
+
+meets:
+  schedule: First Wednesday of the month, 7:00 to 9:00 pm
+  schedule_note: >
+    From the committee's proposed 2026-2027 calendar: in person September
+    to November and March to June, and on Zoom December to February.
+  location: Municipal Building, 205 Claremont Avenue (Zoom in winter)
+  quorum: null
+  dates:
+    - { date: 2026-09-02, note: Proposed }
+    - { date: 2026-10-07, note: Proposed }
+    - { date: 2026-11-04, note: Proposed }
+    - { date: 2026-12-02, note: "Proposed; Zoom" }
+    - { date: 2027-01-06, note: "Proposed; Zoom" }
+    - { date: 2027-02-03, note: "Proposed; Zoom" }
+    - { date: 2027-03-03, note: Proposed }
+    - { date: 2027-04-07, note: Proposed }
+    - { date: 2027-05-05, note: Proposed }
+    - { date: 2027-06-02, note: Proposed }
+
+how_to_engage:
+  public_comment: null
+
+links:
+  official_page: https://www.montclairnjusa.org/Government/Advisory-Committee-Boards-and-Commissions/Parks-Recreation-Advisory-Committee
+
+last_verified: 2026-11-29
+verification_level: township page and Council resolutions read in a browser
+sources:
+  - { title: "Parks & Recreation Advisory Committee (township page)", url: "https://www.montclairnjusa.org/Government/Advisory-Committee-Boards-and-Commissions/Parks-Recreation-Advisory-Committee" }
+  - *cal
+  - { title: "Resolution R-26-298 (PDF, eCode360, September 15, 2026)", url: "https://ecode360.com/MO0769/document/753285613.pdf" }
+  - { title: "Resolution R-26-227 (PDF, eCode360, July 14, 2026)", url: "https://ecode360.com/MO0769/document/753271334.pdf" }
+  - { title: "Resolution R-26-100 (PDF, eCode360, March 17, 2026)", url: "https://ecode360.com/MO0769/document/753239987.pdf" }
+  - { title: "Resolution R-24-296 (PDF, eCode360, December 17, 2024)", url: "https://ecode360.com/MO0769/document/753114046.pdf" }
+  - { title: "Resolution R-24-048 (PDF, eCode360, February 13, 2024)", url: "https://ecode360.com/MO0769/document/753065805.pdf" }
+
+needs_verification:
+  - The current member list, size and officers (the township page lists none)
+  - Whether the proposed meeting calendar was adopted
+  - Public comment rules
+  - Which parks or user groups each member represents

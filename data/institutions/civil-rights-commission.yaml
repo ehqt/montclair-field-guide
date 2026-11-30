@@ -31,30 +31,30 @@ appointed_by: The Township Council
 reports_to: The Township Council
 
 members:
-  - { name: Ravi Srinivasan,        role: Chair }
-  - { name: Matilda Carvajal,       role: Vice Chair }
-  - { name: Leslie K. Brown,        role: Treasurer }
+  - { name: Ravi Srinivasan,        role: Chair, term_ends: "Ends Dec 31, 2026" }
+  - { name: Matilda Carvajal,       role: Vice Chair, term_ends: "Ends Dec 31, 2026" }
+  - { name: Leslie K. Brown,        role: Treasurer, term_ends: "Ends Dec 31, 2028" }
   - { name: null,                   role: Secretary (listed as open) }
-  - { name: Madeline Gale,          role: Commissioner }
-  - { name: Reubena Spence,         role: Commissioner }
-  - { name: Kevin Pierre,           role: Commissioner }
-  - { name: Kevin Allen,            role: Commissioner }
-  - { name: Joni Cohen,             role: Commissioner }
-  - { name: Matt Frankel,           role: Commissioner }
-  - { name: Leonore Dickenson,      role: Commissioner }
-  - { name: Ashley Few,             role: Commissioner }
-  - { name: Madeline Guthrie,       role: Commissioner }
-  - { name: Marcia Almeida,         role: Commissioner }
-  - { name: Jordan Jeremiah Stewart, role: Commissioner }
-  - { name: Danielle Coon,          role: Commissioner }
+  - { name: Madeline Gale,          role: Commissioner, term_ends: "Ends Dec 31, 2028" }
+  - { name: Reubena Spence,         role: Commissioner, term_ends: "Ends Dec 31, 2028" }
+  - { name: Kevin Pierre,           role: Commissioner, term_ends: "Ends Dec 31, 2026" }
+  - { name: Kevin Allen,            role: Commissioner, term_ends: "Ends Dec 31, 2028" }
+  - { name: Joni Cohen,             role: Commissioner, term_ends: "Ends Dec 31, 2026" }
+  - { name: Matt Frankel,           role: Commissioner, term_ends: "Ends Feb 10, 2028" }
+  - { name: Leonore Dickenson,      role: Commissioner, term_ends: "Ends Feb 10, 2028" }
+  - { name: Ashley Few,             role: Commissioner, term_ends: "Ends Jul 13, 2029" }
+  - { name: Madeline Guthrie,       role: Commissioner, term_ends: "Ends Jul 13, 2029" }
+  - { name: Marcia Almeida,         role: Commissioner, term_ends: "Ends Dec 31, 2028" }
+  - { name: Jordan Jeremiah Stewart, role: Commissioner, term_ends: "Ends Jul 13, 2029" }
+  - { name: Danielle Coon,          role: Commissioner, term_ends: "Ends Jul 13, 2029" }
   - { name: Yvonne Bouknight,       role: Board of Education designee }
   - { name: Lieutenant Tyrone Williams, role: Police Department civil rights designee }
   - { name: Alisha Dawkins,         role: "Township designee (EEOC and affordable housing)" }
   - { name: Mayor Renee Baskerville, role: Councilor liaison }
   - { name: null,                   role: Councilor liaison (listed as vacant) }
-  - { name: Hammad Sharif Rahman,   role: High school non-voting designee }
+  - { name: Hammad Sharif Rahman,   role: High school non-voting designee, term_ends: "Ends Jun 30, 2027" }
   - { name: null,                   role: Montclair State University non-voting designee (listed as open) }
-roster_as_of: 2026-10-16
+roster_as_of: 2026-11-29
 
 meets:
   schedule: Usually the third Thursday of the month; public comment from about 7:00 pm
@@ -93,15 +93,20 @@ links:
   minutes: https://www.montclairnjusa.org/Government/Advisory-Committee-Boards-and-Commissions/Civil-Rights-Commission/CRC-Meeting-Minutes
   faqs: https://www.montclairnjusa.org/Government/Advisory-Committee-Boards-and-Commissions/Civil-Rights-Commission/Civil-Rights-Commission-FAQs
 
-last_verified: 2026-10-16
+last_verified: 2026-11-29
 verification_level: township pages read in a browser
 sources:
   - { title: "Civil Rights Commission (township page)", url: "https://www.montclairnjusa.org/Government/Advisory-Committee-Boards-and-Commissions/Civil-Rights-Commission" }
   - { title: "CRC Members (township page)", url: "https://www.montclairnjusa.org/Government/Advisory-Committee-Boards-and-Commissions/Civil-Rights-Commission/CRC-Members" }
   - { title: "Civil Rights Commission, Meeting Dates (township page)", url: "https://www.montclairnjusa.org/Government/Advisory-Committee-Boards-and-Commissions/Civil-Rights-Commission/Meeting-Dates" }
   - { title: "Civil Rights Commission FAQs (township page)", url: "https://www.montclairnjusa.org/Government/Advisory-Committee-Boards-and-Commissions/Civil-Rights-Commission/Civil-Rights-Commission-FAQs" }
+  - { title: "Resolution R-26-229 (PDF, eCode360, July 14, 2026)", url: "https://ecode360.com/MO0769/document/753269870.pdf" }
+  - { title: "Resolution R-26-099 (PDF, eCode360, March 17, 2026)", url: "https://ecode360.com/MO0769/document/753239986.pdf" }
+  - { title: "Resolution R-25-292 (PDF, eCode360, September 30, 2025)", url: "https://ecode360.com/MO0769/document/753194744.pdf" }
+  - { title: "Resolution R-25-035 (PDF, eCode360, February 11, 2025)", url: "https://ecode360.com/MO0769/document/753130785.pdf" }
+  - { title: "Resolution R-24-044 (PDF, eCode360, February 13, 2024)", url: "https://ecode360.com/MO0769/document/753019694.pdf" }
 
 needs_verification:
-  - Members' terms
+  - Whether members appointed by resolution but not on the members page still serve (for example Sheila Michelle Boyd, Brille Kenner and Alanna Kaufman, appointed through September 2028 by R-25-292)
   - The meeting room
   - The member count (the FAQs say 17; the members page lists more names, including designees and liaisons)

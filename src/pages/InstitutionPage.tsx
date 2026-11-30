@@ -40,6 +40,8 @@ function Unconfirmed() {
 }
 
 function Roster({ caption, people }: { caption: string; people: Person[] }) {
+  // The term column shows only when some row has a sourced term.
+  const hasTerms = people.some((p) => p.term_ends != null)
   return (
     <div className="table-wrap">
       <table>
@@ -48,6 +50,7 @@ function Roster({ caption, people }: { caption: string; people: Person[] }) {
           <tr>
             <th scope="col">Name</th>
             <th scope="col">Role</th>
+            {hasTerms && <th scope="col">Term</th>}
           </tr>
         </thead>
         <tbody>
@@ -58,6 +61,7 @@ function Roster({ caption, people }: { caption: string; people: Person[] }) {
                 {p.credentials && <span className="muted">, {p.credentials}</span>}
               </th>
               <td>{p.role}</td>
+              {hasTerms && <td>{p.term_ends ?? <span className="muted">—</span>}</td>}
             </tr>
           ))}
         </tbody>

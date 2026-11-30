@@ -32,17 +32,17 @@ reports_to: null
 
 members:
   - { name: Keith Brodock,          role: "Chair; Class IV (Environmental Commission)" }
-  - { name: Michael Graham,         role: "Vice Chair; Class IV (Historic Preservation Commission)" }
+  - { name: Michael Graham,         role: "Vice Chair; Class IV (Historic Preservation Commission)", term_ends: "Ends Dec 31, 2028" }
   - { name: Mayor Renee Baskerville, role: Class I }
   - { name: Shivaun Gaines,         role: Class II }
-  - { name: Erik D'Amato,           role: Class III }
-  - { name: Carole Willis,          role: Class IV }
-  - { name: Geoffrey Borshof,       role: Class IV }
-  - { name: Thamar Campbell,        role: Class IV }
+  - { name: Erik D'Amato,           role: Class III, term_ends: "Ends Jun 30, 2027" }
+  - { name: Carole Willis,          role: Class IV, term_ends: "Ends Dec 31, 2029" }
+  - { name: Geoffrey Borshof,       role: Class IV, term_ends: "Ends Dec 31, 2027" }
+  - { name: Thamar Campbell,        role: Class IV, term_ends: "Ends Dec 31, 2027" }
   - { name: Anthony Ianuale,        role: Class IV }
-  - { name: Nicole Wallace,         role: Alternate }
-  - { name: Santiago Orbea,         role: Alternate }
-roster_as_of: 2026-10-16
+  - { name: Nicole Wallace,         role: Alternate No. 2, term_ends: "Ends Dec 31, 2027" }
+  - { name: Santiago Orbea,         role: Alternate No. 1, term_ends: "Ends Dec 31, 2026" }
+roster_as_of: 2026-11-29
 
 professionals:
   - { name: Janice Talley, credentials: "P.P., AICP", role: Secretary }
@@ -131,8 +131,14 @@ sources:
   - { title: "Planning Board (township page)", url: "https://www.montclairnjusa.org/Government/Advisory-Committee-Boards-and-Commissions/Planning-Board" }
   - { title: "Planning Board, Members (township page)", url: "https://www.montclairnjusa.org/Government/Advisory-Committee-Boards-and-Commissions/Planning-Board/Members" }
   - { title: "Planning Board, Schedule of Meetings (township page)", url: "https://www.montclairnjusa.org/Government/Advisory-Committee-Boards-and-Commissions/Planning-Board/Schedule-of-Meetings" }
+  - { title: "Resolution R-26-242 (PDF, eCode360, July 14, 2026)", url: "https://ecode360.com/MO0769/document/753271323.pdf" }
+  - { title: "Resolution R-26-098 (PDF, eCode360, March 17, 2026)", url: "https://ecode360.com/MO0769/document/753239985.pdf" }
+  - { title: "Resolution R-26-024 (PDF, eCode360, January 27, 2026)", url: "https://ecode360.com/MO0769/document/753227119.pdf" }
+  - { title: "Resolution R-24-297 (PDF, eCode360, December 17, 2024)", url: "https://ecode360.com/MO0769/document/753114047.pdf" }
+  - { title: "Resolution R-24-182 (PDF, eCode360, July 30, 2024)", url: "https://ecode360.com/MO0769/document/753079053.pdf" }
+  - { title: "Resolution R-24-047 (PDF, eCode360, February 13, 2024)", url: "https://ecode360.com/MO0769/document/753019831.pdf" }
 
   - { title: "Rules of the Planning Board, adopted August 8, 2016, amended June 21, 2021 and December 2, 2024 (PDF, township site)", url: "https://www.montclairnjusa.org/Government/Advisory-Committee-Boards-and-Commissions/Planning-Board/By-Laws-of-the-Planning-Board" }
 needs_verification:
-  - Members' term lengths and term ends
+  - Term ends for the Chair, the Class I and II members and Anthony Ianuale (his last appointment, R-24-182, ran to December 31, 2025)
   - What the board cannot decide

@@ -28,16 +28,17 @@ reports_to: null
 member_terms: 3 years; student members 1 year
 
 members:
-  # The page names six members for a 13-member commission.
-  - { name: Deirdre Malloy, role: Chair }
-  - { name: Alan Cohen,     role: Member }
-  - { name: Antonio Gary,   role: Member }
-  - { name: Kate Albright,  role: Member }
-  - { name: Wendy McNeill,  role: Member }
-  - { name: William Scott,  role: Member }
+  # The page names six members for a 13-member commission. Term ends are
+  # from Council resolutions; R-26-101 spells the name Wendy McNeil.
+  - { name: Deirdre Malloy, role: Chair, term_ends: "Ends Jan 5, 2029" }
+  - { name: Alan Cohen,     role: Member, term_ends: "Ends Dec 31, 2029" }
+  - { name: Antonio Gary,   role: Member, term_ends: "Ends Sep 29, 2028" }
+  - { name: Kate Albright,  role: Member, term_ends: "Ends Jan 5, 2029" }
+  - { name: Wendy McNeill,  role: Member, term_ends: "Ends Dec 31, 2029" }
+  - { name: William Scott,  role: Member, term_ends: "Ends Dec 31, 2026" }
   - { name: Mayor Dr. Renee Baskerville, role: Councilor liaison }
   - { name: Aminah Toler,   role: "Councilor liaison (4th Ward)" }
-roster_as_of: 2026-10-16
+roster_as_of: 2026-11-29
 
 professionals:
   - { name: Janice Talley, role: "Staff liaison; Director of Planning and Community Development" }
@@ -85,14 +86,19 @@ links:
   meetings_url: https://www.montclairnjusa.org/Government/Advisory-Committee-Boards-and-Commissions/Housing-Commission/Housing-Commission-Meeting-Schedule
   agendas_url: https://ecode360.com/MO0769/documents/Agendas
 
-last_verified: 2026-10-16
+last_verified: 2026-11-29
 verification_level: township pages read in a browser
 sources:
   - { title: "Housing Commission (township page)", url: "https://www.montclairnjusa.org/Government/Advisory-Committee-Boards-and-Commissions/Housing-Commission" }
   - { title: "Housing Commission Members (township page)", url: "https://www.montclairnjusa.org/Government/Advisory-Committee-Boards-and-Commissions/Housing-Commission/Housing-Commission-Members" }
   - { title: "Housing Commission Meetings Schedule (township page)", url: "https://www.montclairnjusa.org/Government/Advisory-Committee-Boards-and-Commissions/Housing-Commission/Housing-Commission-Meeting-Schedule" }
+  - { title: "Resolution R-25-293 (PDF, eCode360, September 30, 2025)", url: "https://ecode360.com/MO0769/document/753194749.pdf" }
+  - { title: "Resolution R-24-045 (PDF, eCode360, February 13, 2024)", url: "https://ecode360.com/MO0769/document/753019830.pdf" }
+  - { title: "Resolution R-23-267 (PDF, eCode360, November 13, 2023)", url: "https://ecode360.com/MO0769/document/752997403.pdf" }
+  - { title: "Resolution R-26-011 (PDF, eCode360, January 6, 2026)", url: "https://ecode360.com/MO0769/document/753218269.pdf" }
+  - { title: "Resolution R-26-101 (PDF, eCode360, March 17, 2026)", url: "https://ecode360.com/MO0769/document/753239988.pdf" }
 
 needs_verification:
   - The other seats (the members page names six of 13)
-  - Members' term ends
+  - Whether Christina Kata (appointed through 2026, R-24-045) and Marialena Marzullo (appointed through September 2028, R-25-293) still serve; the members page does not list them
   - Public comment rules

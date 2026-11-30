@@ -30,19 +30,21 @@ reports_to: null
 member_terms: 4 years; alternates 2 years
 
 members:
-  # The page lists six regular members for a seven-member board.
-  - { name: John McCullough,      role: Chair }
-  - { name: Jerry Simon,          role: Vice Chair }
-  - { name: Jonathan Moore,       role: Member }
-  - { name: Jay Church,           role: Member }
-  - { name: Angela Harris,        role: Member }
-  - { name: John Caulfield,       role: Member }
-  - { name: null,                 role: Member }
-  - { name: F. Sebastian Vieira,  role: First Alternate }
-  - { name: Jamena Grant,         role: Second Alternate }
-  - { name: Charles Griffith,     role: Third Alternate }
-  - { name: Daniel Cruz,          role: Fourth Alternate }
-roster_as_of: 2026-10-16
+  # Seats and term ends from Council resolutions (R-23-004, R-24-043,
+  # R-24-183, R-26-021). The members page still lists Vieira and Grant as
+  # first and second alternates.
+  - { name: John McCullough,      role: Chair, term_ends: "Ends Dec 31, 2027" }
+  - { name: Jerry Simon,          role: Vice Chair, term_ends: "Ends Dec 31, 2027" }
+  - { name: Jonathan Moore,       role: Member, term_ends: "Ends Dec 31, 2027" }
+  - { name: Jay Church,           role: Member, term_ends: "Ends Dec 31, 2026" }
+  - { name: Angela Harris,        role: Member, term_ends: "Ends Dec 31, 2029" }
+  - { name: John Caulfield,       role: Member, term_ends: "Ends Dec 31, 2029" }
+  - { name: F. Sebastian Vieira,  role: Member, term_ends: "Ends Dec 31, 2029" }
+  - { name: Jamena Grant,         role: First Alternate, term_ends: "Ends Dec 31, 2026" }
+  - { name: null,                 role: Second Alternate }
+  - { name: Charles Griffith,     role: Third Alternate, term_ends: "Ends Dec 31, 2026" }
+  - { name: Daniel Cruz,          role: Fourth Alternate, term_ends: "Ends Dec 31, 2026" }
+roster_as_of: 2026-11-29
 
 professionals:
   - { name: Janice Talley, credentials: "P.P., AICP", role: Secretary }
@@ -105,9 +107,23 @@ sources:
   - { title: "Zoning Board of Adjustment (township page)", url: "https://www.montclairnjusa.org/Government/Advisory-Committee-Boards-and-Commissions/Zoning-Board-of-Adjustment" }
   - { title: "Zoning Board of Adjustment, Members (township page)", url: "https://www.montclairnjusa.org/Government/Advisory-Committee-Boards-and-Commissions/Zoning-Board-of-Adjustment/Members" }
   - { title: "Board of Adjustment, Schedule of Meetings (township page)", url: "https://www.montclairnjusa.org/Government/Advisory-Committee-Boards-and-Commissions/Zoning-Board-of-Adjustment/Zoning-Board-of-Adjustment-Schedule-of-Meetings" }
+  - { title: "Resolution R-26-021 (PDF, eCode360, January 27, 2026)", url: "https://ecode360.com/MO0769/document/753227112.pdf" }
+  - { title: "Resolution R-25-246 (PDF, eCode360, August 12, 2025)", url: "https://ecode360.com/MO0769/document/753176571.pdf" }
+  - { title: "Resolution R-24-183 (PDF, eCode360, July 30, 2024)", url: "https://ecode360.com/MO0769/document/753079055.pdf" }
+  - { title: "Resolution R-24-043 (PDF, eCode360, February 13, 2024)", url: "https://ecode360.com/MO0769/document/753019826.pdf" }
+  - { title: "Resolution R-23-004 (PDF, eCode360, January 17, 2023)", url: "https://ecode360.com/MO0769/document/707009901.pdf" }
 
   - { title: "By-Laws of the Zoning Board of Adjustment (PDF, township site)", url: "https://www.montclairnjusa.org/files/content/public/v/2/government/advisory-committee-boards-and-commissions/zoning-board-of-adjustment/by-laws-of-the-zoning-board-of-adjustment/zba-by-laws.pdf" }
+notes:
+  - title: The members page is behind the Council's appointments
+    body: >-
+      On January 27, 2026 the Council appointed Sebastian F. Vieira, until
+      then the first alternate, to a regular seat through 2029, and moved
+      Jamena Grant from second to first alternate for the rest of 2026
+      (R-26-021). The township's members page still lists them as first
+      and second alternates. This page follows the resolution.
+    sources:
+      - { title: "Resolution R-26-021 (PDF, eCode360, January 27, 2026)", url: "https://ecode360.com/MO0769/document/753227112.pdf" }
 needs_verification:
-  - The seventh regular seat (the members page lists six)
+  - Who holds the second alternate seat (Jamena Grant moved from second to first alternate in January 2026)
   - Whether the bylaws are current (they are undated and provide for two alternates; the members page describes up to four)
-  - Members' term ends

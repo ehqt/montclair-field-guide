@@ -27,15 +27,15 @@ reports_to: null
 members:
   # Names, offices and the terms as the district writes them are from the
   # district's Board of Education page.
-  - { name: Yvonne Bouknight,    role: President,      term_ends: "Term 2026-2028" }
-  - { name: Holly Shaw,          role: Vice President, term_ends: "Term 2025-2027" }
-  - { name: Melanie Deysher,     role: Member,         term_ends: "Term 2024-2026" }
-  - { name: Phaedra Dunn,        role: Member,         term_ends: "Term 2024-2026" }
-  - { name: Sean Long,           role: Member,         term_ends: "Term 2026-2028" }
-  - { name: Kerri McMahon,       role: Member,         term_ends: "Term 2026-2028" }
-  - { name: Jada Roman,          role: Member,         term_ends: "Term 2025-2027" }
-  - { name: Eric Scherzer,       role: Member,         term_ends: "Term 2025-2027" }
-  - { name: Allison Silverstein, role: Member,         term_ends: "Term 2024-2026" }
+  - { name: Yvonne Bouknight,    role: President,      term_ends: "2026-2028" }
+  - { name: Holly Shaw,          role: Vice President, term_ends: "2025-2027" }
+  - { name: Melanie Deysher,     role: Member,         term_ends: "2024-2026" }
+  - { name: Phaedra Dunn,        role: Member,         term_ends: "2024-2026" }
+  - { name: Sean Long,           role: Member,         term_ends: "2026-2028" }
+  - { name: Kerri McMahon,       role: Member,         term_ends: "2026-2028" }
+  - { name: Jada Roman,          role: Member,         term_ends: "2025-2027" }
+  - { name: Eric Scherzer,       role: Member,         term_ends: "2025-2027" }
+  - { name: Allison Silverstein, role: Member,         term_ends: "2024-2026" }
 roster_as_of: 2026-10-16
 
 professionals:
@@ -93,11 +93,11 @@ links:
 last_verified: 2026-11-29
 verification_level: district pages read in a browser
 sources:
-  - { title: "Essex County Clerk, 2026 General Election results (county results site, last updated November 18, 2026)", url: "https://results.enr.clarityelections.com/NJ/Essex/127486/web.345435/#/summary" }
   - { title: "Board of Education (district page)", url: "https://www.montclairps.org/board_of_education" }
   - { title: "About the Board (district page)", url: "https://www.montclairps.org/board_of_education/about_the_board" }
   - { title: "Superintendent (district page)", url: "https://www.montclairps.org/district/superintendent" }
   - { title: "Essex County Clerk, 2026 Official General Election Sample Ballots (PDF)", url: "https://www.essexclerk.com/_Content/pdf/Essex-2026-Sample-Ballots.pdf" }
+  - { title: "Essex County Clerk, 2026 General Election results (county results site, last updated November 18, 2026)", url: "https://results.enr.clarityelections.com/NJ/Essex/127486/web.345435/#/summary" }
 
 needs_verification:
   - Length of a term and the month terms begin
